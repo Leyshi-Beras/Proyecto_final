@@ -1,0 +1,11 @@
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_negocio.dll
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_negocio.pdb
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_datos.dll
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_entidad.dll
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_datos.pdb
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\bin\Debug\Capa_entidad.pdb
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\obj\Debug\Capa_negocio.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\obj\Debug\Capa_negocio.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\obj\Debug\Capa_negocio.dll
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\obj\Debug\Capa_negocio.pdb
+C:\Users\Usuario\Downloads\2024-C-3\P2\Practicas\Examen final\Sistema_control_edificios\Capa_negocio\obj\Debug\Capa_neg.E8DC8671.Up2Date

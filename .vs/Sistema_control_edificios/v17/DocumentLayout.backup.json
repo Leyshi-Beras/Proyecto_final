@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\2024-C-3\\P2\\Practicas\\Examen final\\Sistema_control_edificios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CD91BB4-B70C-4260-B907-F0A7F4FB6B95}|Capa_datos\\Capa_datos.csproj|c:\\users\\usuario\\downloads\\2024-c-3\\p2\\practicas\\examen final\\sistema_control_edificios\\capa_datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CD91BB4-B70C-4260-B907-F0A7F4FB6B95}|Capa_datos\\Capa_datos.csproj|solutionrelative:capa_datos\\conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{358800D9-9C43-4BF2-A218-E395A4F65CC7}|Capa_negocio\\Capa_negocio.csproj|c:\\users\\usuario\\downloads\\2024-c-3\\p2\\practicas\\examen final\\sistema_control_edificios\\capa_negocio\\n_edificio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{358800D9-9C43-4BF2-A218-E395A4F65CC7}|Capa_negocio\\Capa_negocio.csproj|solutionrelative:capa_negocio\\n_edificio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\2024-C-3\\P2\\Practicas\\Examen final\\Sistema_control_edificios\\Capa_datos\\Conexion.cs",
+              "RelativeDocumentMoniker": "Capa_datos\\Conexion.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\2024-C-3\\P2\\Practicas\\Examen final\\Sistema_control_edificios\\Capa_datos\\Conexion.cs*",
+              "RelativeToolTip": "Capa_datos\\Conexion.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T02:16:11.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "N_edificio.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\2024-C-3\\P2\\Practicas\\Examen final\\Sistema_control_edificios\\Capa_negocio\\N_edificio.cs",
+              "RelativeDocumentMoniker": "Capa_negocio\\N_edificio.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\2024-C-3\\P2\\Practicas\\Examen final\\Sistema_control_edificios\\Capa_negocio\\N_edificio.cs",
+              "RelativeToolTip": "Capa_negocio\\N_edificio.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAADkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T23:15:37.783Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
